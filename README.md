@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Bhanvi V 👋
 
-<!--
-**BhanviV/BhanviV** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science (AI & ML) Student
 
-Here are some ideas to get you started:
+🌱 Currently Learning
+- Python Programming
+- Machine Learning
+- Data Structures & Algorithms
+- Deep Learning Fundamentals
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Areas of Interest
+- Artificial Intelligence
+- Machine Learning
+- Data Science
+- Software Development
+
+🚀 Goals
+- Build real-world AI/ML projects
+- Contribute to open-source projects
+- Continuously improve programming skills
+
+📫 Connect with me
+- LinkedIn: Add your LinkedIn profile here
+
+⭐ "Learning, Building, and Growing Every Day"
