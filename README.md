@@ -19,7 +19,4 @@
 - Contribute to open-source projects
 - Continuously improve programming skills
 
-📫 Connect with me
-- LinkedIn: Add your LinkedIn profile here
-
 ⭐ "Learning, Building, and Growing Every Day"
